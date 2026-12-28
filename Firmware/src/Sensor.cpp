@@ -1,7 +1,7 @@
 #include "Sensor.h"
 
 Sensor::Sensor(uint8_t t, uint8_t e)
-: trig(t), echo(e), threshold(30) {}
+: trig(t), echo(e), threshold(60) {}
 void Sensor::begin(){
     pinMode(trig, OUTPUT);
     pinMode(echo,  INPUT);

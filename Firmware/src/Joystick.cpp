@@ -3,7 +3,7 @@
 Joystick::Joystick(uint8_t x, uint8_t y, uint8_t button)
 : xPin(x), yPin(y), buttonPin(button), departure(true) {
     station[0] = 0;
-    station[1] = 1;
+    station[1] = 2;
 }
 void Joystick::begin(){
     pinMode(xPin,INPUT);

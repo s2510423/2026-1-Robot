@@ -15,7 +15,7 @@ Sensor sensor(22, 23);
 Radar radar(sensor, sensorServo);
 
 Display display;
-Joystick joystick(A1, A0, 14);
+Joystick joystick(A1, 14, A0);
 Interface interface(display, joystick);
 
 Husky husky;
@@ -24,4 +24,6 @@ Gyro gyro;
 Cart cart(mobile, radar, gyro, husky, interface);
 
 void setup(){}
-void loop(){ cart.drive(); }
+void loop(){ 
+    cart.drive();     
+}

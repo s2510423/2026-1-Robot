@@ -13,7 +13,11 @@ void Display::begin(){
 }
 void Display::printCode(uint8_t code){
     if (code == 0) {display.print("TR"); }
-    else {display.print(code+6); }
+    else if (code<4) {
+        display.print(0);
+        display.print(code+6); 
+    }
+    else{ display.print(code+6); }
 }
 void Display::menu() {
     display.setCursor(13,0);
@@ -29,7 +33,7 @@ void Display::selected() {
     display.clear();
     display.setCursor(0,0);
     display.print("  [ Selected ]  ");
-    display.setCursor(0,0);
+    display.setCursor(0,1);
     display.print("  ");
     printCode(departure);
     display.print("  ===>  ");
